@@ -1,0 +1,85 @@
+# Poe Rust SDK 配置示例文件
+# 复制此文件为 bot.toml 并填入您的实际配置
+
+[bot]
+# 机器人名称
+name = "MyPoeBot"
+
+# Poe 访问密钥（必需）
+# 从 https://poe.com/create_bot 获取
+access_key = "your-poe-access-key-here"
+
+# 是否允许无密钥访问（仅用于开发测试）
+allow_without_key = false
+
+[server]
+# 服务器监听地址
+host = "0.0.0.0"
+
+# 服务器端口
+port = 8080
+
+# 请求超时时间（毫秒）
+request_timeout_ms = 600000
+
+# 最大请求大小（字节）
+max_request_size = 1048576
+
+[cors]
+# 是否启用 CORS
+enable = true
+
+# 允许的源域名
+origins = ["*"]
+
+# 允许的请求头
+allowed_headers = ["*"]
+
+# 允许的 HTTP 方法
+allowed_methods = ["GET", "POST", "OPTIONS"]
+
+[logging]
+# 日志级别: trace, debug, info, warn, error
+level = "info"
+
+# 是否启用结构化日志
+structured = true
+
+# 日志输出格式: json, pretty, compact
+format = "pretty"
+
+[features]
+# 是否启用流式响应
+streaming = true
+
+# 是否启用请求验证
+validation = true
+
+# 是否启用指标收集
+metrics = false
+
+# 是否启用健康检查端点
+health_check = true
+
+[limits]
+# 最大响应长度（字符）
+max_response_length = 100000
+
+# 最大建议回复数量
+max_suggested_replies = 10
+
+# 最大建议回复长度（字符）
+max_suggested_reply_length = 1000
+
+# 请求频率限制（每分钟）
+rate_limit_per_minute = 60
+
+[development]
+# 开发模式（启用详细日志和调试功能）
+dev_mode = false
+
+# 是否在开发模式下自动重载
+auto_reload = false
+
+# 测试模式（跳过某些验证）
+test_mode = false
